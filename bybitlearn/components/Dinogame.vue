@@ -74,6 +74,8 @@ var checkDead = setInterval(function() {
 #dinogame {
   width: 1200px;
   height: 400px;
+  align-items: center;
+  margin-top: 150px;
   border: 2px solid black;
 }
 #player {

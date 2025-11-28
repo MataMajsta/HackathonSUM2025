@@ -2,7 +2,7 @@
     <div id="games" @click="paliIgru()">
         <div class="redoviIgara">
             <div class="slikaTekst">
-                <img src='https://icons.iconarchive.com/icons/alecive/flatwoken/512/Apps-2048-icon.png' class="gameIcons"/> <p> 2048 </p>
+                <img src='https://images.seeklogo.com/logo-png/47/1/dinosaur-game-logo-png_seeklogo-473669.png' class="gameIcons" alt="Dino game" loading="lazy" /> <p>Dino game</p>
             </div>
             <div class="slikaTekst">
                 <img src='https://cdn-icons-png.freepik.com/512/3292/3292221.png' class="gameIcons"/> <p> Snake </p>
@@ -27,6 +27,7 @@ const paliIgru = async () => {
     var element = document.getElementById("games");
     element.style.opacity = 0;
     element.style.transition = "all 1s";
+    document.getElementById("naslov").style.display = "none";
     var element2 = document.getElementById("bigDino");
     setTimeout(() => {
         element.style.display = "none";
@@ -41,6 +42,7 @@ const paliIgru = async () => {
     display: none;
     flex-direction: column;
     gap: 20px;
+    margin-top: 100px;
 }
 .gameIcons {
     height: 200px;

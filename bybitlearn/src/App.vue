@@ -21,19 +21,20 @@ const homeScreen = () => {
 
 <style>
 body {
-  background-color: #212D40;
-  color: #D66853;
-  font-family: cursive;
+  background-color: #19183B;
+  color: #708993;
+  font-family: Bookman;
 }
 #mainApp {
   display: flex;
 }
 #strelicaNazad {
   display: none;
-  height: 150px;
-  width: 150px;
+  height: 100px;
+  width: 100px;
   position: absolute;
   top: 50px;
   left: 50px;
+  filter: hue-rotate(100deg) saturate(4) brightness(0.9);
 }
 </style>
